@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Healthcare AI Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>🏥 Healthcare AI</h2>
+
+        <button class="new-chat">
+            + New Chat
+        </button>
+
+        <div class="suggestions">
+
+            <h3>Suggested Questions</h3>
+
+            <button class="suggestion">
+                How many diabetic patients?
+            </button>
+
+            <button class="suggestion">
+                What is the visitor policy?
+            </button>
+
+            <button class="suggestion">
+                Insurance claim process
+            </button>
+
+            <button class="suggestion">
+                Emergency admission rules
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Chat -->
+
+    <main class="chat-container">
+
+        <div class="header">
+
+            <h1>Healthcare Query Assistant</h1>
+
+            <p>Multi-Agent AI System</p>
+
+        </div>
+
+        <div id="chat-box">
+
+            <div class="bot-message">
+
+                <span class="agent">
+
+                    🤖 Assistant
+
+                </span>
+
+                <p>
+
+                    Hello 👋
+
+                    Ask me anything about
+
+                    patients or hospital policies.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="input-area">
+
+            <input
+                    id="user-input"
+                    type="text"
+                    placeholder="Ask your healthcare question...">
+
+            <button id="send-btn">
+
+                Send
+
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
