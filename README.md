@@ -1,4 +1,4 @@
-# Healthcare AI Assistant
+# CarePilot Healthcare AI Assistant
 
 An AI-powered multi-agent healthcare assistant built using Flask, SQLite, FAISS, Ollama, and RAG.
 
